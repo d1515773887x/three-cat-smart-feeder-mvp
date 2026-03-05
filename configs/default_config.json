@@ -1,0 +1,20 @@
+﻿{
+  "device_id": "feeder-home-001",
+  "feed_times": ["07:00", "12:30", "19:00"],
+  "scheduled_dispense_g": 20,
+  "proximity_dispense_g": 10,
+  "min_fallback_grams": 8,
+  "no_cat_timeout_sec": 120,
+  "leftover_threshold_g": 3,
+  "confidence_threshold": 0.85,
+  "vote_window_seconds": 5,
+  "identification_interval_sec": 1,
+  "cloud_retry_interval_sec": 30,
+  "jam_min_moved_g": 0.5,
+  "return_mode": "hopper",
+  "cats": [
+    {"id": "cow", "name": "奶牛", "daily_target_g": 45},
+    {"id": "calico", "name": "三花", "daily_target_g": 55},
+    {"id": "blue", "name": "蓝猫", "daily_target_g": 50}
+  ]
+}
